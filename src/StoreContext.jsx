@@ -2,7 +2,7 @@ import { useState, useEffect,createContext } from "react";
 export const StoreContext = createContext(null);
 
 const StoreContextProvider = ({ children }) => {
-    const url = "https://localhost:3000";
+    const url = "http://localhost:3000";
 
     const [token, setToken] = useState("");
     console.log("token from storecontext", token);
